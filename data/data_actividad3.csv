@@ -1,0 +1,4 @@
+ratio,rwlock_throughput,mutex_throughput,speedup
+50,1475028,3093130,-52.3
+70,1188275,3694008,-67.8    
+90,4500000,3180000,-71.3
